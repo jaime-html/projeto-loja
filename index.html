@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global-Tec Componentes</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="topo">
+        <div class="container">
+            <h1 class="logo">Global<span>Tec</span></h1>
+            <nav class="menu">
+                <a href="#">Home</a>
+                <a href="#">Produtos</a>
+                <a href="#">Ofertas</a>
+                <a href="#">Contato</a>
+                <a href="#" id="abrir-carrinho">🛒 Carrinho (<span id="qtde">0</span>)</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner -->
+    <section class="banner">
+        <div class="container">
+            <h2>Componentes Eletrônicos de Qualidade</h2>
+            <p>Peças para eletrônica, automação e manutenção.</p>
+            <a href="#" class="botao">Comprar Agora</a>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section class="produtos container">
+        <h2>Nossos Produtos</h2>
+        <div class="grade-produtos">
+            <div class="card" data-nome="Kit Resistores" data-preco="12.90">
+                <img src="https://via.placeholder.com/250x180" alt="Resistores">
+                <h3>Kit Resistores</h3>
+                <p>R$ 12,90</p>
+                <button class="adicionar">Adicionar ao Carrinho</button>
+            </div>
+            <div class="card" data-nome="Capacitores" data-preco="18.50">
+                <img src="https://via.placeholder.com/250x180" alt="Capacitores">
+                <h3>Capacitores</h3>
+                <p>R$ 18,50</p>
+                <button class="adicionar">Adicionar ao Carrinho</button>
+            </div>
+            <div class="card" data-nome="Arduino Uno R3" data-preco="89.90">
+                <img src="https://via.placeholder.com/250x180" alt="Arduino">
+                <h3>Arduino Uno R3</h3>
+                <p>R$ 89,90</p>
+                <button class="adicionar">Adicionar ao Carrinho</button>
+            </div>
+            <div class="card" data-nome="Sensor PIR" data-preco="25.00">
+                <img src="https://via.placeholder.com/250x180" alt="Sensor PIR">
+                <h3>Sensor PIR</h3>
+                <p>R$ 25,00</p>
+                <button class="adicionar">Adicionar ao Carrinho</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Carrinho -->
+    <div id="carrinho-modal" class="modal">
+        <div class="modal-conteudo">
+            <span class="fechar">&times;</span>
+            <h2>Seu Carrinho</h2>
+            <ul id="lista-carrinho"></ul>
+            <p class="total">Total: R$ <span id="total">0,00</span></p>
+            <button id="finalizar">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <p>&copy; 2025 Global-Tec Componentes. Todos os direitos reservados.</p>
+    </footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+
+
